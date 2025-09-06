@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../appsdev"
+		},
+		{
+			"path": "../flutter_application_1"
+		},
+		{
+			"path": "../flutter_pinoyfreecoder"
+		},
+		{
+			"path": "../sp_elec_mob"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "appsdev"
+	}
+}

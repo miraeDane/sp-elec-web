@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Order System</title>
+    <style>
+        h4{
+            margin: 10px;
+        }
+       
+    </style>
+</head>
+<body>
+    <h2>Mary's Dining</h2>
+    <form method="post" action="foodOrder.php">
+        <table width="100%">
+            <tr><h4>Select Food</h4></tr>
+            <tr>
+                <select name="cakename">
+                    <option>Blueberry Cake</option>
+                    <option>Red Velvet Cake</option>
+                    <option>Mango cake</option>
+                    <option>Brownies</option>
+                 </select>
+            </tr>
+            <tr> Quantity 
+                <input type="text" name="foodqty" style="width: 5%">
+            </tr>
+            <br><br>
+            <tr><h4>Select Drink</h4></tr>
+            <tr>
+                <select name="drinkname">
+                    <option>Iced Coffee</option>
+                    <option>Okinawa Milktea</option>
+                    <option>Wintermelon</option>
+                    <option>Hot Coffee</option>
+                 </select>
+            </tr>
+            <tr> Quantity 
+                <input type="text" name="drinkqty" style="width: 5%">
+            </tr>
+        </table><br>
+        <input type="submit" value="Place Order">
+
+    </form>
+</body>
+</html>

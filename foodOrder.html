@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Order Form</title>
+</head>
+<body>
+    <h1>Food Order Form</h1>
+    <form method="post" action="process_order.php">
+        <label for="item_name">Item Name:</label>
+        <input type="text" name="item_name" id="item_name" required><br><br>
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" name="quantity" id="quantity" required><br><br>
+
+        <label for="price">Price per Item:</label>
+        <input type="number" step="0.01" name="price" id="price" required><br><br>
+
+        <label for="special_instructions">Special Instructions:</label><br>
+        <textarea name="special_instructions" id="special_instructions" rows="4" cols="50"></textarea><br><br>
+
+        <input type="submit" value="Place Order">
+    </form>
+</body>
+</html>
